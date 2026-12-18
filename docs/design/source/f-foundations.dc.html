@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>기초 · 디자인 토큰 · 모름지기</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Pretendard';src:url(/_blob/d6a7335d1dba51b0f1fb102454f596df) format('woff2');font-weight:45 920;font-display:swap}
+body{margin:0}
+a{color:#2348C4}
+input::placeholder,textarea::placeholder{color:#646B7A;opacity:1}
+.tt{width:100%;border-collapse:separate;border-spacing:0;overflow:clip}
+.tt tbody tr:last-child > *{border-bottom:0}
+</style>
+</helmet>
+<div style="width: 1440px; box-sizing: border-box; display: flex; flex-direction: column; gap: 64px; padding: 64px 72px 80px; background: #FFFFFF; color: #16181D; font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif; word-break: keep-all">
+<header style="display: flex; flex-direction: column; gap: 10px; max-width: 880px">
+<p aria-hidden="true" style="margin: 0; display: flex; align-items: flex-start; gap: 4px; font-size: 28px; line-height: 36px; font-weight: 700; letter-spacing: -0.025em">모름지기<span style="width: 7px; height: 7px; margin-top: 7px; border-radius: 1.5px; background: #2A55D4"></span></p>
+<h1 style="margin: 0; font-size: 22px; line-height: 30px; font-weight: 600">기초 · 디자인 토큰</h1>
+<p style="margin: 0; font-size: 15px; line-height: 24px; color: #4B5262">라이트 테마 1개 모드. 이름은 값이 아니라 역할을 말해요. 룩은 차가운 중립 2층 위에 잉크 블루 강조색 하나예요. 장부처럼 줄이 맞고, 색과 움직임은 상태를 알릴 때만 써요.</p>
+</header>
+<section aria-labelledby="f-color" style="display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 id="f-color" style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600">색 · 역할 토큰</h2>
+<p style="margin: 0; font-size: 14px; line-height: 22px; color: #4B5262">대비는 WCAG 2.2 AA 기준으로 계산했어요. 글자 4.5:1, 입력 칸 테두리·아이콘·포커스 고리·막대 3:1 이상이에요. 빨강은 오류에만 쓰고, 미해결에는 쓰지 않아요.</p>
+</div>
+<sc-for list="{{ groups }}" as="g" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; color: #3D4452">{{ g.title }}</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 20px 16px">
+<sc-for list="{{ g.items }}" as="s" hint-placeholder-count="6">
+<div style="width: 166px; display: flex; flex-direction: column; gap: 4px">
+<span style="height: 56px; margin-bottom: 4px; border-radius: 8px; background: {{ s.css }}; box-shadow: inset 0 0 0 1px rgba(22, 24, 29, 0.08)"></span>
+<code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; line-height: 18px; color: #16181D">{{ s.n }}</code>
+<span style="font-size: 12px; line-height: 16px; color: #4B5262; font-variant-numeric: tabular-nums">{{ s.h }}</span>
+<span style="font-size: 12px; line-height: 16px; color: #646B7A">{{ s.note }}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</sc-for>
+</section>
+<section aria-labelledby="f-type" style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h2 id="f-type" style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600">글자</h2>
+<p style="margin: 0; font-size: 14px; line-height: 22px; color: #4B5262">UI는 Pretendard 한 가족, 굵기는 400 · 500 · 600 세 개(워드마크만 700). 고정폭 JetBrains Mono는 InlineCode·원문·미리보기 원문에만 써요. 크기는 고정 단계이고 화면 폭에 따라 늘이지 않아요. 한글은 어절 단위로 줄을 바꿔요.</p>
+</div>
+<table class="tt" aria-labelledby="f-type">
+<thead>
+<tr>
+<th scope="col" style="width: 16%; height: 36px; padding: 0 16px 0 0; border-bottom: 1px solid #D9DDE3; text-align: left; font-size: 12px; font-weight: 500; color: #646B7A">토큰</th>
+<th scope="col" style="width: 13%; padding: 0 16px 0 0; border-bottom: 1px solid #D9DDE3; text-align: left; font-size: 12px; font-weight: 500; color: #646B7A">크기 / 줄 높이 · 굵기</th>
+<th scope="col" style="width: 21%; padding: 0 16px 0 0; border-bottom: 1px solid #D9DDE3; text-align: left; font-size: 12px; font-weight: 500; color: #646B7A">쓰는 곳</th>
+<th scope="col" style="width: 50%; padding: 0; border-bottom: 1px solid #D9DDE3; text-align: left; font-size: 12px; font-weight: 500; color: #646B7A">예시</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="height: 60px; padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3"><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">type/display</code></td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262; font-variant-numeric: tabular-nums">28 / 36 · 700</td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262">워드마크 (S00)</td><td style="padding: 8px 0; border-bottom: 1px solid #EEF0F3; font-size: 28px; line-height: 36px; font-weight: 700; letter-spacing: -0.025em">모름지기</td></tr>
+<tr><td style="height: 52px; padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3"><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">type/title-lg</code></td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262; font-variant-numeric: tabular-nums">22 / 30 · 600</td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262">화면 제목 h1</td><td style="padding: 8px 0; border-bottom: 1px solid #EEF0F3; font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.01em">모름 로그</td></tr>
+<tr><td style="height: 52px; padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3"><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">type/title-md</code></td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262; font-variant-numeric: tabular-nums">17 / 26 · 600</td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262">섹션 h2, 빠른 입력 상황 칸(400)</td><td style="padding: 8px 0; border-bottom: 1px solid #EEF0F3; font-size: 17px; line-height: 26px; font-weight: 600">이번 주 모름 로그</td></tr>
+<tr><td style="height: 52px; padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3"><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">type/title-sm</code></td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262; font-variant-numeric: tabular-nums">15 / 22 · 600</td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262">소제목 h3, 패널 제목</td><td style="padding: 8px 0; border-bottom: 1px solid #EEF0F3; font-size: 15px; line-height: 22px; font-weight: 600">GitHub PR 리뷰 코멘트</td></tr>
+<tr><td style="height: 52px; padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3"><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">type/body</code></td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262; font-variant-numeric: tabular-nums">15 / 24 · 400<br>모바일 16 / 24</td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262">목록 상황 1줄, 입력 칸, 긴 글</td><td style="padding: 8px 0; border-bottom: 1px solid #EEF0F3; font-size: 15px; line-height: 24px"><code style="padding: 1px 5px; border-radius: 4px; background: #F1F3F6; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px">Dockerfile</code> 고칠 때마다 <code style="padding: 1px 5px; border-radius: 4px; background: #F1F3F6; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px">npm install</code> 다시 돎 · React Query 캐시</td></tr>
+<tr><td style="height: 52px; padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3"><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">type/label</code></td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262; font-variant-numeric: tabular-nums">14 / 20 · 500</td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262">버튼, 탭, 메뉴, 링크</td><td style="padding: 8px 0; border-bottom: 1px solid #EEF0F3; font-size: 14px; line-height: 20px; font-weight: 500">해결로 표시 · 주간 점검 열기</td></tr>
+<tr><td style="height: 52px; padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3"><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">type/body-sm</code></td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262; font-variant-numeric: tabular-nums">13 / 20 · 400</td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262">도움말, 보조 설명, 칸 라벨(600)</td><td style="padding: 8px 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; line-height: 20px; color: #4B5262">비워 두면 이력서로 내보낼 때 '문제' 줄이 빠져요</td></tr>
+<tr><td style="height: 52px; padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3"><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">type/caption</code></td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262; font-variant-numeric: tabular-nums">12 / 16 · 500</td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262">날짜, 개수, 배지, Kbd</td><td style="padding: 8px 0; border-bottom: 1px solid #EEF0F3; font-size: 12px; line-height: 16px; font-weight: 500; color: #4B5262; font-variant-numeric: tabular-nums">2026년 12월 29일 (화) · 5개 · 미해결 2 · 1,024</td></tr>
+<tr><td style="height: 52px; padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3"><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">type/code</code></td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262; font-variant-numeric: tabular-nums">13 / 20 · 400</td><td style="padding: 0 16px 0 0; border-bottom: 1px solid #EEF0F3; font-size: 13px; color: #4B5262">InlineCode, 가져오기 원문, md 원문</td><td style="padding: 8px 0; border-bottom: 1px solid #EEF0F3; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; line-height: 20px">- 2027-01-05 / 레이어 캐시, COPY 순서 / 해결: package.json 먼저 COPY</td></tr>
+</tbody>
+</table>
+</section>
+<section aria-labelledby="f-space" style="display: flex; flex-direction: column; gap: 20px">
+<h2 id="f-space" style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600">간격 · 둥글기 · 높이</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: flex-start">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0 0 4px; font-size: 14px; line-height: 20px; font-weight: 600; color: #3D4452">간격 (4px 단위)</h3>
+<sc-for list="{{ spaces }}" as="sp" hint-placeholder-count="10">
+<div style="display: flex; align-items: center; gap: 12px"><code style="width: 72px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; color: #3D4452">{{ sp.n }}</code><span style="width: {{ sp.w }}; height: 12px; border-radius: 2px; background: #5B7FE3"></span><span style="font-size: 12px; color: #646B7A; font-variant-numeric: tabular-nums">{{ sp.v }}</span></div>
+</sc-for>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0 0 4px; font-size: 14px; line-height: 20px; font-weight: 600; color: #3D4452">둥글기</h3>
+<div style="display: flex; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 6px; align-items: center"><span style="width: 72px; height: 72px; border: 1px solid #8A919E; border-radius: 4px; background: #F6F7F9"></span><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">radius/sm 4</code><span style="font-size: 12px; color: #646B7A">칩 · Kbd · 코드</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px; align-items: center"><span style="width: 72px; height: 72px; border: 1px solid #8A919E; border-radius: 6px; background: #F6F7F9"></span><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">radius/md 6</code><span style="font-size: 12px; color: #646B7A">버튼 · 입력 칸</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px; align-items: center"><span style="width: 72px; height: 72px; border: 1px solid #8A919E; border-radius: 10px; background: #F6F7F9"></span><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">radius/lg 10</code><span style="font-size: 12px; color: #646B7A">카드 · 시트 · 토스트</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px; align-items: center"><span style="width: 72px; height: 72px; border: 1px solid #8A919E; border-radius: 999px; background: #F6F7F9"></span><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">radius/full</code><span style="font-size: 12px; color: #646B7A">배지 · Fab</span></div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0 0 4px; font-size: 14px; line-height: 20px; font-weight: 600; color: #3D4452">높이 (그림자)</h3>
+<div style="display: flex; gap: 24px; padding: 12px; border-radius: 10px; background: #F6F7F9">
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: center"><span style="width: 96px; height: 64px; border-radius: 8px; background: #FFFFFF; box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06), 0 6px 16px rgba(16, 24, 40, 0.12)"></span><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">elevation/1</code><span style="font-size: 12px; color: #646B7A">메뉴 · 툴팁</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: center"><span style="width: 96px; height: 64px; border-radius: 8px; background: #FFFFFF; box-shadow: 0 2px 4px rgba(16, 24, 40, 0.10), 0 8px 20px rgba(16, 24, 40, 0.16)"></span><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">elevation/2</code><span style="font-size: 12px; color: #646B7A">토스트 · Fab</span></div>
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: center"><span style="width: 96px; height: 64px; border-radius: 8px; background: #FFFFFF; box-shadow: 0 2px 6px rgba(16, 24, 40, 0.08), 0 16px 40px rgba(16, 24, 40, 0.20)"></span><code style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px">elevation/3</code><span style="font-size: 12px; color: #646B7A">시트 · 대화상자</span></div>
+</div>
+<p style="margin: 0; max-width: 380px; font-size: 13px; line-height: 20px; color: #4B5262">목록과 카드는 그림자 대신 면과 간격으로 나눠요. 위에 뜨는 것만 그림자를 써요.</p>
+</div>
+</div>
+</section>
+<section aria-labelledby="f-comp" style="display: flex; flex-direction: column; gap: 24px">
+<h2 id="f-comp" style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600">핵심 컴포넌트 표본</h2>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 40px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; color: #3D4452">StatusBadge · 색 없이도 구분</h3>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<span style="display: inline-flex; align-items: center; gap: 4px; height: 22px; padding: 0 8px 0 5px; border-radius: 999px; background: #ECF1FE; color: #2246B8; font-size: 12px; font-weight: 600"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="5.9"></circle><path d="M5.5 5.6a1.55 1.55 0 1 1 2.2 1.4c-.45.22-.7.55-.7 1.05v.2"></path><path d="M7 10.1h.01" stroke-width="1.8"></path></svg>미해결</span>
+<span style="display: inline-flex; align-items: center; gap: 4px; height: 22px; padding: 0 8px 0 5px; color: #5B6372; font-size: 12px; font-weight: 500"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="6.5" fill="#7A8291"></circle><path d="m4.3 7.1 1.8 1.8 3.6-3.7" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>해결</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; height: 26px; padding: 0 10px 0 7px; border-radius: 999px; background: #ECF1FE; color: #2246B8; font-size: 13px; font-weight: 600"><svg width="16" height="16" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="5.9"></circle><path d="M5.5 5.6a1.55 1.55 0 1 1 2.2 1.4c-.45.22-.7.55-.7 1.05v.2"></path><path d="M7 10.1h.01" stroke-width="1.7"></path></svg>미해결</span>
+<span style="display: inline-flex; align-items: center; gap: 5px; height: 26px; padding: 0 10px 0 7px; color: #5B6372; font-size: 13px; font-weight: 500"><svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="6.5" fill="#7A8291"></circle><path d="m4.3 7.1 1.8 1.8 3.6-3.7" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>해결</span>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 20px; color: #4B5262">미해결은 빈 고리 + '?', 해결은 채운 원 + 체크. 모양과 글자로 흑백에서도 갈려요. 해결 행은 글자색·굵기를 한 단계 낮춰 덜 띄게 해요.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; color: #3D4452">Button</h3>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<button type="button" style="height: 32px; padding: 0 16px; border: 0; border-radius: 6px; background: #2A55D4; color: #FFFFFF; font-family: inherit; font-size: 14px; font-weight: 600">저장</button>
+<button type="button" style="height: 32px; padding: 0 12px; border: 1px solid #C9CED6; border-radius: 6px; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 14px; font-weight: 500">해결로 표시</button>
+<button type="button" style="height: 32px; padding: 0 12px; border: 0; border-radius: 6px; background: transparent; color: #3D4452; font-family: inherit; font-size: 14px; font-weight: 500">변경 취소</button>
+<button type="button" style="height: 32px; padding: 0 12px; border: 0; border-radius: 6px; background: transparent; color: #B42318; font-family: inherit; font-size: 14px; font-weight: 500">삭제</button>
+<button type="button" aria-label="닫기" style="display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 6px; background: transparent; color: #4B5262"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m5.5 5.5 9 9M14.5 5.5l-9 9"></path></svg></button>
+<button type="button" disabled style="height: 32px; padding: 0 16px; border: 0; border-radius: 6px; background: #E3E6EB; color: #7A8291; font-family: inherit; font-size: 14px; font-weight: 600">저장</button>
+<button type="button" style="height: 32px; padding: 0 16px; border: 0; border-radius: 6px; background: #2A55D4; color: #FFFFFF; font-family: inherit; font-size: 14px; font-weight: 600; outline: 2px solid #2A55D4; outline-offset: 2px">포커스</button>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 20px; color: #4B5262">주 버튼은 화면당 1개. 포커스 고리는 2px 강조색 + 2px 띄움으로 모든 바탕에서 3:1 이상이에요.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; color: #3D4452">KeywordChip · Kbd · InlineCode · CountBadge</h3>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<span style="display: inline-flex; align-items: center; height: 22px; padding: 0 7px; border-radius: 4px; background: #F1F3F6; color: #4B5262; font-size: 12px; font-weight: 500"><span aria-hidden="true" style="color: #8A919E">#</span>레이어 캐시</span>
+<span style="display: inline-flex; align-items: center; gap: 2px; height: 26px; padding: 0 2px 0 8px; border-radius: 4px; background: #F1F3F6; color: #3D4452; font-size: 13px; font-weight: 500"><span aria-hidden="true" style="color: #8A919E">#</span>응집도<span aria-hidden="true" style="display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; color: #646B7A"><svg width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m5.5 5.5 9 9M14.5 5.5l-9 9"></path></svg></span></span>
+<span style="display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: 6px; background: #F1F3F6; font-size: 14px; font-weight: 500">타입 가드<span style="color: #4B5262; font-weight: 400">3회</span></span>
+<span style="font-size: 12px; font-weight: 500; color: #646B7A">+2</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<kbd style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 5px; box-sizing: border-box; border: 1px solid #D3D8E0; border-bottom-width: 2px; border-radius: 4px; background: #FFFFFF; color: #4B5262; font-family: inherit; font-size: 12px; font-weight: 500">N</kbd>
+<kbd style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 5px; box-sizing: border-box; border: 1px solid #D3D8E0; border-bottom-width: 2px; border-radius: 4px; background: #FFFFFF; color: #4B5262; font-family: inherit; font-size: 12px; font-weight: 500">Ctrl+Enter</kbd>
+<code style="padding: 1px 5px; border-radius: 4px; background: #F1F3F6; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px">npm install</code>
+<span style="display: inline-flex; align-items: center; height: 20px; padding: 0 6px; border-radius: 999px; background: #EEF0F3; color: #4B5262; font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums">140</span>
+<span style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 6px; box-sizing: border-box; border-radius: 999px; background: #2A55D4; color: #FFFFFF; font-size: 12px; font-weight: 600">3</span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; color: #3D4452">입력 칸 · 기본 / 포커스 / 오류</h3>
+<input aria-label="기본 입력 칸 예시" placeholder="키워드 추가" style="height: 36px; box-sizing: border-box; padding: 0 12px; border: 1px solid #8A919E; border-radius: 6px; background: #FFFFFF; font-family: inherit; font-size: 14px">
+<input aria-label="포커스 입력 칸 예시" value="hydration" style="height: 36px; box-sizing: border-box; padding: 0 12px; border: 1px solid #2A55D4; border-radius: 6px; box-shadow: 0 0 0 1px #2A55D4; outline: 0; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 14px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<input aria-label="오류 입력 칸 예시" aria-invalid="true" placeholder="무엇에 막혔나요? 한 줄이면 충분해요" style="height: 36px; box-sizing: border-box; padding: 0 12px; border: 1px solid #B42318; border-radius: 6px; box-shadow: 0 0 0 1px #B42318; background: #FFFFFF; font-family: inherit; font-size: 14px">
+<span style="display: flex; align-items: center; gap: 6px; font-size: 13px; line-height: 20px; color: #B42318"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7.25"></circle><path d="M10 6v4.5M10 13.5h.01" stroke-width="1.8"></path></svg>상황을 한 줄 적어 주세요</span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; color: #3D4452">Banner · 정보 (경고처럼 보이지 않게)</h3>
+<div role="status" style="display: flex; align-items: flex-start; gap: 8px; padding: 12px 14px; border-radius: 8px; background: #F3F5F8; font-size: 14px; line-height: 22px; color: #3D4452"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 2px; color: #5B6475"><circle cx="10" cy="10" r="7.25"></circle><path d="M10 9v4.5M10 6.5h.01" stroke-width="1.8"></path></svg>인터넷에 연결되어 있지 않아요. 입력한 내용은 이 기기에 보관돼요.</div>
+<div style="display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 8px; background: #FFF8EB; font-size: 13px; line-height: 20px; color: #7A4A00"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 999px; background: #B26B00"></span>저장하지 않은 변경이 있어요</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; color: #3D4452">Toast · 저장 완료 + 되돌리기 5초</h3>
+<div role="status" style="align-self: flex-start; display: flex; align-items: center; gap: 12px; height: 44px; padding: 0 8px 0 14px; border-radius: 10px; background: #16181D; color: #FFFFFF; font-size: 14px; box-shadow: 0 2px 4px rgba(16, 24, 40, 0.10), 0 8px 20px rgba(16, 24, 40, 0.16)"><span aria-hidden="true" style="display: flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 999px; background: #3DA474"><svg width="11" height="11" viewBox="0 0 14 14"><path d="m3.5 7.2 2.3 2.3 4.7-4.9" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>모름 로그를 저장했어요<button type="button" style="height: 32px; padding: 0 10px; border: 0; border-radius: 6px; background: transparent; color: #A9BEFF; font-family: inherit; font-size: 14px; font-weight: 600">되돌리기</button></div>
+<p style="margin: 0; font-size: 13px; line-height: 20px; color: #4B5262">화면 아래 가운데(모바일은 탭 바 위). 마우스를 올리거나 포커스가 있으면 시간이 멈춰요.</p>
+</div>
+</div>
+</section>
+<section aria-labelledby="f-assets" style="display: flex; flex-direction: column; gap: 20px">
+<h2 id="f-assets" style="margin: 0; font-size: 20px; line-height: 28px; font-weight: 600">워드마크 · 앱 아이콘 방향 · 라이선스</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: flex-start">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; color: #3D4452">워드마크 full · mark</h3>
+<div style="display: flex; align-items: center; gap: 28px">
+<span aria-hidden="true" style="display: flex; align-items: flex-start; gap: 3px; font-size: 18px; line-height: 26px; font-weight: 700; letter-spacing: -0.02em">모름지기<span style="width: 5px; height: 5px; margin-top: 5px; border-radius: 1px; background: #2A55D4"></span></span>
+<span aria-hidden="true" style="display: flex; align-items: flex-start; gap: 2px; font-size: 18px; line-height: 26px; font-weight: 700">모<span style="width: 5px; height: 5px; margin-top: 5px; border-radius: 1px; background: #2A55D4"></span></span>
+</div>
+<p style="margin: 0; max-width: 300px; font-size: 13px; line-height: 20px; color: #4B5262">오른쪽 위 작은 사각형은 '모름을 지키는 사람'이 켜 둔 작은 불빛이에요. 장식은 이것 하나뿐이에요.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; color: #3D4452">앱 아이콘 (꽉 찬 바탕 · 1글자)</h3>
+<div style="display: flex; align-items: flex-end; gap: 20px">
+<span aria-hidden="true" style="position: relative; display: flex; align-items: center; justify-content: center; width: 96px; height: 96px; border-radius: 22px; background: #2A55D4; color: #FFFFFF; font-size: 52px; line-height: 1; font-weight: 700; letter-spacing: -0.04em">모<span style="position: absolute; top: 22px; right: 18px; width: 10px; height: 10px; border-radius: 2px; background: #BFD0FF"></span></span>
+<span aria-hidden="true" style="position: relative; display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 7px; background: #2A55D4; color: #FFFFFF; font-size: 18px; line-height: 1; font-weight: 700">모<span style="position: absolute; top: 6px; right: 5px; width: 4px; height: 4px; border-radius: 1px; background: #BFD0FF"></span></span>
+<span aria-hidden="true" style="display: flex; align-items: center; justify-content: center; width: 16px; height: 16px; border-radius: 4px; background: #2A55D4; color: #FFFFFF; font-size: 10px; line-height: 1; font-weight: 700">모</span>
+<span aria-hidden="true" style="display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 12px; background: #16181D"><span style="position: relative; display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 7px; background: #2A55D4; color: #FFFFFF; font-size: 18px; line-height: 1; font-weight: 700">모</span></span>
+</div>
+<p style="margin: 0; max-width: 360px; font-size: 13px; line-height: 20px; color: #4B5262">96 · 32 · 16px, 맨 오른쪽은 다크 작업 표시줄 위. 16px에서는 불빛을 빼고 글자만 남겨요. 최종 PNG·SVG 세트는 다음 단계예요.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px; max-width: 420px">
+<h3 style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; color: #3D4452">글꼴 · 아이콘 라이선스</h3>
+<ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 13px; line-height: 20px; color: #3D4452">
+<li>Pretendard 1.3.9 (가변) · SIL Open Font License 1.1 · github.com/orioncactus/pretendard · woff2 자체 호스팅</li>
+<li>JetBrains Mono · SIL Open Font License 1.1 · Google Fonts</li>
+<li>아이콘 · 직접 그린 선 SVG 한 벌 (20px 격자, 선 1.5px, currentColor). 외부 라이브러리 없음</li>
+</ul>
+</div>
+</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var s = function (n, h, note, css) { return { n: n, h: h, note: note, css: css || h }; };
+    return {
+      groups: [
+        { title: '바탕', items: [
+          s('bg/canvas', '#FFFFFF', '본문'),
+          s('bg/subtle', '#F6F7F9', 'SideNav · 상세 패널 (2층)'),
+          s('bg/hover', '#EFF1F4', '행 · 메뉴 hover'),
+          s('bg/selected', '#ECF1FE', '선택된 행 · 미해결 배지'),
+          s('bg/inline-code', '#F1F3F6', 'InlineCode · 칩'),
+          s('bg/scrim', 'rgba(22,24,29,.36)', '오버레이 뒤', 'rgba(22, 24, 29, 0.36)')
+        ] },
+        { title: '글자', items: [
+          s('text/primary', '#16181D', '흰 바탕 17.8:1'),
+          s('text/secondary', '#4B5262', '7.8:1 · 2층 위 7.3:1'),
+          s('text/tertiary', '#646B7A', '5.4:1 · 자리표시 포함'),
+          s('text/disabled', '#9AA0AC', '대비 예외 · 읽을 수는 있게'),
+          s('text/link', '#2348C4', '7.5:1'),
+          s('text/on-accent', '#FFFFFF', '강조 바탕 위 6.3:1')
+        ] },
+        { title: '강조 · 테두리 · 포커스', items: [
+          s('accent/default', '#2A55D4', '주 버튼 · 현재 선택'),
+          s('accent/hover', '#2148BB', '흰 글자 7.8:1'),
+          s('accent/active', '#1B3DA0', '흰 글자 9.5:1'),
+          s('accent/subtle', '#E6ECFB', '현재 메뉴 바탕 (글자 6.7:1)'),
+          s('border/default', '#E3E6EB', '머리카락 선'),
+          s('border/strong', '#8A919E', '입력 칸 테두리 3.2:1'),
+          s('focus/ring', '#2A55D4', '2px · 2층 위 5.9:1')
+        ] },
+        { title: '상태 · 피드백 · 차트', items: [
+          s('status/unresolved', '#2246B8', '바탕 #ECF1FE 위 7.1:1'),
+          s('status/resolved', '#5B6372', '6.1:1 · 아이콘 #7A8291 3.9:1'),
+          s('feedback/error', '#B42318', '6.6:1 · 오류에만'),
+          s('feedback/warning', '#7A4A00', '바탕 #FFF8EB 위 7.1:1'),
+          s('feedback/success', '#18794E', '토스트 아이콘 5.4:1'),
+          s('feedback/info', '#5B6475', '바탕 #F3F5F8 · 중립'),
+          s('chart/bar', '#5B7FE3', '3.8:1 · hover #2A55D4')
+        ] }
+      ],
+      spaces: [
+        { n: 'space/1', v: '4', w: '4px' }, { n: 'space/2', v: '8', w: '8px' }, { n: 'space/3', v: '12', w: '12px' },
+        { n: 'space/4', v: '16', w: '16px' }, { n: 'space/5', v: '20', w: '20px' }, { n: 'space/6', v: '24', w: '24px' },
+        { n: 'space/8', v: '32', w: '32px' }, { n: 'space/10', v: '40', w: '40px' }, { n: 'space/12', v: '48', w: '48px' },
+        { n: 'space/16', v: '64', w: '64px' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

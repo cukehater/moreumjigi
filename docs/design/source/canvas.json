@@ -1,0 +1,303 @@
+{
+  "v": 3,
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-17T09:55:00Z"
+  },
+  "title": "모름지기 화면 디자인",
+  "launch": {
+    "view": "canvas",
+    "page": "desktop"
+  },
+  "pages": [
+    {
+      "id": "desktop",
+      "name": "데스크톱 1440"
+    },
+    {
+      "id": "mobile",
+      "name": "모바일 390"
+    },
+    {
+      "id": "phase2",
+      "name": "2단계"
+    },
+    {
+      "id": "foundation",
+      "name": "기초 · 토큰"
+    }
+  ],
+  "boards": {
+    "Main.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 1000,
+      "title": "S01 모름 로그 / 기본",
+      "page": "desktop",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "S02-detail.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 1000,
+      "title": "S02 모름 로그 상세 / 기본",
+      "page": "desktop",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "S03-review.dc.html": {
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 1000,
+      "title": "S03 주간 점검 / 기본",
+      "page": "desktop",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "P01-overlay.dc.html": {
+      "x": 0,
+      "y": 1120,
+      "w": 1440,
+      "h": 900,
+      "title": "P01 빠른 입력 / overlay / 자동완성 열림",
+      "page": "desktop",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "S04-achievements.dc.html": {
+      "x": 1520,
+      "y": 1120,
+      "w": 1440,
+      "h": 1300,
+      "title": "S04 성과 로그 / 기본",
+      "page": "desktop",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "S05-stats.dc.html": {
+      "x": 3040,
+      "y": 1120,
+      "w": 1440,
+      "h": 960,
+      "title": "S05 키워드 통계 / 기본",
+      "page": "desktop",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "S06-export.dc.html": {
+      "x": 0,
+      "y": 2540,
+      "w": 1440,
+      "h": 1000,
+      "title": "S06 내보내기 / 기본",
+      "page": "desktop",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "S07-import.dc.html": {
+      "x": 1520,
+      "y": 2540,
+      "w": 1440,
+      "h": 900,
+      "title": "S07 가져오기 / 1단계 입력",
+      "page": "desktop",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "S07-preview.dc.html": {
+      "x": 3040,
+      "y": 2540,
+      "w": 1440,
+      "h": 900,
+      "title": "S07 가져오기 / 2단계 미리보기",
+      "page": "desktop",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "S09-settings.dc.html": {
+      "x": 0,
+      "y": 3660,
+      "w": 1440,
+      "h": 1500,
+      "title": "S09 설정 / 기본",
+      "page": "desktop",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "S00-login.dc.html": {
+      "x": 1520,
+      "y": 3660,
+      "w": 1440,
+      "h": 900,
+      "title": "S00 로그인 / 기본",
+      "page": "desktop",
+      "expand": "fill"
+    },
+    "S10-notfound.dc.html": {
+      "x": 3040,
+      "y": 3660,
+      "w": 1440,
+      "h": 900,
+      "title": "S10 오류·404 / 404",
+      "page": "desktop",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "S10-error.dc.html": {
+      "x": 0,
+      "y": 5280,
+      "w": 1440,
+      "h": 900,
+      "title": "S10 오류·404 / 오류",
+      "page": "desktop",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "P02-shortcuts.dc.html": {
+      "x": 1520,
+      "y": 5280,
+      "w": 1440,
+      "h": 900,
+      "title": "P02 단축키 도움말 / 기본",
+      "page": "desktop",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "m-S00-login.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "S00 로그인 / 기본",
+      "page": "mobile"
+    },
+    "m-S01-logs.dc.html": {
+      "x": 470,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "S01 모름 로그 / 기본",
+      "page": "mobile",
+      "is_interactive": true
+    },
+    "m-P01-sheet.dc.html": {
+      "x": 940,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "P01 빠른 입력 / sheet / 기본",
+      "page": "mobile",
+      "is_interactive": true
+    },
+    "m-S02-detail.dc.html": {
+      "x": 1410,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "S02 모름 로그 상세 / 기본",
+      "page": "mobile",
+      "is_interactive": true
+    },
+    "m-S03-review.dc.html": {
+      "x": 1880,
+      "y": 0,
+      "w": 390,
+      "h": 1500,
+      "title": "S03 주간 점검 / 기본",
+      "page": "mobile",
+      "is_interactive": true
+    },
+    "p2-S08-inbox.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 1240,
+      "title": "S08 초안함 / 기본",
+      "page": "phase2",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "p2-P01-window.dc.html": {
+      "x": 1520,
+      "y": 0,
+      "w": 720,
+      "h": 560,
+      "title": "P01 빠른 입력 / window / 기본 · 저장 확인",
+      "page": "phase2"
+    },
+    "p2-S09-integrations.dc.html": {
+      "x": 2320,
+      "y": 0,
+      "w": 1440,
+      "h": 1200,
+      "title": "S09 설정 / 자동 수집 연동",
+      "page": "phase2",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    "f-foundations.dc.html": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 3000,
+      "title": "기초 · 디자인 토큰",
+      "page": "foundation"
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "S02-detail.dc.html",
+    "S03-review.dc.html",
+    "P01-overlay.dc.html",
+    "S04-achievements.dc.html",
+    "S05-stats.dc.html",
+    "S06-export.dc.html",
+    "S07-import.dc.html",
+    "S07-preview.dc.html",
+    "S09-settings.dc.html",
+    "S00-login.dc.html",
+    "S10-notfound.dc.html",
+    "S10-error.dc.html",
+    "P02-shortcuts.dc.html",
+    "m-S00-login.dc.html",
+    "m-S01-logs.dc.html",
+    "m-P01-sheet.dc.html",
+    "m-S02-detail.dc.html",
+    "m-S03-review.dc.html",
+    "p2-S08-inbox.dc.html",
+    "p2-P01-window.dc.html",
+    "p2-S09-integrations.dc.html",
+    "f-foundations.dc.html"
+  ],
+  "notes": {
+    "title-desktop": {
+      "x": 0,
+      "y": -300,
+      "text": "MVP · 데스크톱 1440",
+      "kind": "title1",
+      "maxW": 4480,
+      "page": "desktop"
+    },
+    "title-mobile": {
+      "x": 0,
+      "y": -300,
+      "text": "MVP · 모바일 390",
+      "kind": "title1",
+      "maxW": 2270,
+      "page": "mobile"
+    },
+    "title-phase2": {
+      "x": 0,
+      "y": -300,
+      "text": "2단계 · 디자인만, 개발은 MVP 다음",
+      "kind": "title1",
+      "maxW": 3760,
+      "page": "phase2"
+    }
+  },
+  "designSystems": []
+}

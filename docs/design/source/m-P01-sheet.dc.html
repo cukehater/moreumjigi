@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>P01 빠른 입력 (바텀시트) · 모름지기</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Pretendard';src:url(/_blob/d6a7335d1dba51b0f1fb102454f596df) format('woff2');font-weight:45 920;font-display:swap}
+body{margin:0}
+a{color:#2348C4}a:hover{color:#1B3A9F}
+input::placeholder,textarea::placeholder{color:#646B7A;opacity:1}
+</style>
+</helmet>
+<div style="position: relative; width: 390px; height: 844px; overflow: hidden; background: #FFFFFF; color: #16181D; font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif; word-break: keep-all">
+<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none">
+<dc-import name="m-S01-logs" hint-size="390px,844px"></dc-import>
+</div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(22, 24, 29, 0.40)"></div>
+<div role="dialog" aria-modal="true" aria-labelledby="sheet-title" style="position: absolute; left: 0; right: 0; bottom: 336px; display: flex; flex-direction: column; gap: 14px; padding: 8px 16px 12px; border-radius: 16px 16px 0 0; background: #FFFFFF; box-shadow: 0 -8px 28px rgba(16, 24, 40, 0.16)">
+<span aria-hidden="true" style="align-self: center; width: 36px; height: 5px; border-radius: 3px; background: #C9CED6"></span>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<h2 id="sheet-title" style="margin: 0; font-size: 17px; line-height: 24px; font-weight: 600">새 모름 로그</h2>
+<a href="m-S01-logs.dc.html" style="display: inline-flex; align-items: center; height: 44px; padding: 0 4px 0 12px; color: #3D4452; text-decoration: none; font-size: 15px; font-weight: 500">닫기</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="sheet-situation" style="font-size: 13px; line-height: 18px; font-weight: 600; color: #3D4452">상황</label>
+<div style="position: relative">
+<textarea id="sheet-situation" rows="1" enterkeyhint="done" placeholder="무엇에 막혔나요? 한 줄이면 충분해요" style="display: block; width: 100%; box-sizing: border-box; margin: 0; padding: 11px 12px; border: 1px solid #2A55D4; border-radius: 8px; box-shadow: 0 0 0 1px #2A55D4; outline: 0; resize: none; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 16px; line-height: 24px">배포 후 환경 변수가 안 읽힘</textarea>
+<span aria-hidden="true" style="position: absolute; left: 187px; top: 14px; width: 2px; height: 19px; background: #2A55D4"></span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="sheet-kw" style="font-size: 13px; line-height: 18px; font-weight: 600; color: #3D4452">키워드</label>
+<div style="display: flex; align-items: center; gap: 4px; height: 48px; box-sizing: border-box; padding: 0 12px; border: 1px solid #8A919E; border-radius: 8px; background: #FFFFFF; color: #8A919E; font-size: 16px"><span aria-hidden="true">#</span><input id="sheet-kw" placeholder="키워드 (선택)" style="flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; outline: 0; background: transparent; color: #16181D; font-family: inherit; font-size: 16px"></div>
+</div>
+<a href="m-S01-logs.dc.html" style="display: flex; align-items: center; justify-content: center; height: 48px; margin-top: 2px; border-radius: 8px; background: #2A55D4; color: #FFFFFF; text-decoration: none; font-size: 16px; font-weight: 600">저장</a>
+</div>
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 336px; display: flex; align-items: center; justify-content: center; background: repeating-linear-gradient(135deg, #E9EBEF 0 10px, #E3E6EB 10px 20px); color: #4B5262; font-size: 12px; line-height: 18px; text-align: center">화면 키보드 자리 (OS가 그려요)<br>Enter 키 라벨: 완료</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

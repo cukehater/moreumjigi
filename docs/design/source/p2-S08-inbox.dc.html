@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>S08 초안함 · 모름지기</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Pretendard';src:url(/_blob/d6a7335d1dba51b0f1fb102454f596df) format('woff2');font-weight:45 920;font-display:swap}
+body{margin:0}
+a{color:#2348C4}a:hover{color:#1B3A9F}
+input::placeholder,textarea::placeholder{color:#646B7A;opacity:1}
+</style>
+</helmet>
+<div style="min-height: 100vh; display: flex; flex-wrap: wrap; background: #FFFFFF; color: #16181D; font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif; word-break: keep-all">
+<nav aria-label="주 메뉴" style="flex: 1 0 240px; box-sizing: border-box; padding: 20px 12px 16px; background: #F6F7F9; display: flex; flex-direction: column; justify-content: space-between; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<a href="Main.dc.html" style="align-self: flex-start; display: flex; align-items: flex-start; gap: 3px; padding: 2px 10px; color: #16181D; text-decoration: none; font-size: 18px; line-height: 26px; font-weight: 700; letter-spacing: -0.02em">모름지기<span aria-hidden="true" style="width: 5px; height: 5px; margin-top: 5px; border-radius: 1px; background: #2A55D4"></span></a>
+<a href="P01-overlay.dc.html" style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px 0 10px; box-sizing: border-box; border: 1px solid #D3D8E0; border-radius: 6px; background: #FFFFFF; color: #16181D; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M10 4.5v11M4.5 10h11"></path></svg><span style="flex: 1">새 모름 로그</span><kbd style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 5px; box-sizing: border-box; border: 1px solid #D3D8E0; border-bottom-width: 2px; border-radius: 4px; background: #FFFFFF; color: #4B5262; font-family: inherit; font-size: 12px; font-weight: 500">N</kbd></a>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="M7.5 5.5h8.5M7.5 10h8.5M7.5 14.5h8.5"></path><path d="M4 5.5h.01M4 10h.01M4 14.5h.01" stroke-width="2"></path></svg>모름 로그</a>
+<a href="p2-S08-inbox.dc.html" aria-current="page" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 8px 0 10px; border-radius: 6px; background: #E6ECFB; color: #2246B8; text-decoration: none; font-size: 14px; font-weight: 600"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 10.5 5.6 4.9A1.5 1.5 0 0 1 7 4h6a1.5 1.5 0 0 1 1.4.9l2.1 5.6V15a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 15z"></path><path d="M3.5 10.5H7l1 2h4l1-2h3.5"></path></svg><span style="flex: 1">초안함</span><span aria-label="확인 안 한 초안 3개" style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 6px; box-sizing: border-box; border-radius: 999px; background: #2A55D4; color: #FFFFFF; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums">3</span></a>
+<a href="S03-review.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><rect x="3.5" y="4.5" width="13" height="12" rx="2"></rect><path d="M3.5 8.5h13M7 3v3M13 3v3M7.75 12.5l1.5 1.5 3-3"></path></svg>주간 점검</a>
+<a href="S04-achievements.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="M11.5 3H6a1.5 1.5 0 0 0-1.5 1.5v11A1.5 1.5 0 0 0 6 17h8a1.5 1.5 0 0 0 1.5-1.5V7z"></path><path d="M11.5 3v4h4M7.5 10.5h5M7.5 13.5h3.5"></path></svg>성과 로그</a>
+<a href="S05-stats.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="M4 3.5v13"></path><rect x="6.75" y="5" width="6.5" height="2.5" rx="1"></rect><rect x="6.75" y="9" width="9.5" height="2.5" rx="1"></rect><rect x="6.75" y="13" width="4.5" height="2.5" rx="1"></rect></svg>키워드 통계</a>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<a href="S07-import.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="M10 3.5v8.5M6.75 8.75 10 12l3.25-3.25M3.5 12.5v2A1.5 1.5 0 0 0 5 16h10a1.5 1.5 0 0 0 1.5-1.5v-2"></path></svg>가져오기</a>
+<a href="S06-export.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="M10 12V3.5M6.75 6.75 10 3.5l3.25 3.25M3.5 12.5v2A1.5 1.5 0 0 0 5 16h10a1.5 1.5 0 0 0 1.5-1.5v-2"></path></svg>내보내기</a>
+<a href="p2-S09-integrations.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="M3.5 6.5h7M14.5 6.5h2M3.5 13.5h2M9.5 13.5h7"></path><circle cx="12.5" cy="6.5" r="2"></circle><circle cx="7.5" cy="13.5" r="2"></circle></svg>설정</a>
+<div style="height: 1px; margin: 8px 4px; background: #E3E6EB"></div>
+<a href="P02-shortcuts.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 8px 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><rect x="2.5" y="5" width="15" height="10" rx="2"></rect><path d="M7 12h6"></path><path d="M5.75 8.5h.01M8.6 8.5h.01M11.4 8.5h.01M14.25 8.5h.01" stroke-width="2"></path></svg><span style="flex: 1">단축키</span><kbd style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 5px; box-sizing: border-box; border: 1px solid #D3D8E0; border-bottom-width: 2px; border-radius: 4px; background: #FFFFFF; color: #4B5262; font-family: inherit; font-size: 12px; font-weight: 500">?</kbd></a>
+<a href="S00-login.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="M8 16.5H5.5A1.5 1.5 0 0 1 4 15V5a1.5 1.5 0 0 1 1.5-1.5H8M12.5 13.5 16 10l-3.5-3.5M16 10H8"></path></svg>로그아웃</a>
+</div>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 28px 48px 56px">
+<div style="max-width: 960px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h1 style="margin: 0; font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.01em">초안함</h1>
+<p style="margin: 0; font-size: 14px; line-height: 22px; color: #4B5262">자동으로 모은 막힌 순간이에요. 저장하면 모름 로그가 되고, 버리면 사라져요.</p>
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 4px">
+<label style="display: flex; align-items: center; gap: 10px; min-height: 36px; padding-left: 17px; font-size: 14px; font-weight: 500; cursor: pointer"><span aria-hidden="true" style="flex: 0 0 auto; display: flex; align-items: center; justify-content: center; width: 16px; height: 16px; border-radius: 4px; background: #2A55D4"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 5h6" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"></path></svg></span><input type="checkbox" aria-checked="mixed" style="position: absolute; opacity: 0; width: 1px; height: 1px">모두 선택</label>
+<button type="button" style="height: 36px; padding: 0 14px; border: 1px solid #E4B4AE; border-radius: 6px; background: #FFFFFF; color: #B42318; font-family: inherit; font-size: 14px; font-weight: 500; cursor: pointer">선택한 2개 모두 버리기</button>
+</div>
+<div style="display: flex; flex-direction: column; border: 1px solid #E3E6EB; border-radius: 10px; overflow: hidden">
+<article style="display: flex; gap: 12px; padding: 16px 16px 14px; border-bottom: 1px solid #E3E6EB">
+<span aria-hidden="true" style="flex: 0 0 auto; display: flex; align-items: center; justify-content: center; width: 16px; height: 16px; margin-top: 3px; border-radius: 4px; background: #2A55D4"><svg width="10" height="10" viewBox="0 0 10 10"><path d="m2 5.2 2 2 4-4.4" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap">
+<span style="display: inline-flex; align-items: center; gap: 5px; height: 22px; padding: 0 7px 0 6px; border-radius: 4px; background: #EEF0F3; color: #3D4452; font-size: 12px; font-weight: 600"><svg width="13" height="13" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5 7.5 10 4 13.5M9.5 14h6.5"></path></svg>Claude Code</span>
+<span style="font-size: 13px; color: #646B7A; font-variant-numeric: tabular-nums">오늘 오후 2:32</span>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 24px; font-weight: 500"><code style="padding: 1px 5px; border-radius: 4px; background: #F1F3F6; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px">pnpm build</code> 할 때 공통 UI 패키지 타입이 앱에서 any로 잡힘</p>
+<div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap">
+<span style="display: inline-flex; align-items: center; height: 22px; padding: 0 7px; border-radius: 4px; background: #F1F3F6; color: #4B5262; font-size: 12px; font-weight: 500"><span aria-hidden="true" style="color: #8A919E">#</span>타입 선언</span>
+<span style="display: inline-flex; align-items: center; height: 22px; padding: 0 7px; border-radius: 4px; background: #F1F3F6; color: #4B5262; font-size: 12px; font-weight: 500"><span aria-hidden="true" style="color: #8A919E">#</span>workspace 의존성</span>
+<span style="display: inline-flex; align-items: center; gap: 4px; height: 22px; margin-left: 4px; padding: 0 8px 0 5px; border-radius: 999px; background: #ECF1FE; color: #2246B8; font-size: 12px; font-weight: 600"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="5.9"></circle><path d="M5.5 5.6a1.55 1.55 0 1 1 2.2 1.4c-.45.22-.7.55-.7 1.05v.2"></path><path d="M7 10.1h.01" stroke-width="1.8"></path></svg>미해결</span>
+</div>
+<figure style="margin: 2px 0 0; display: flex; flex-direction: column; gap: 4px; padding: 10px 12px; border-radius: 6px; background: #F6F7F9">
+<figcaption style="font-size: 12px; line-height: 16px; font-weight: 600; color: #646B7A">발췌</figcaption>
+<blockquote style="margin: 0; font-size: 14px; line-height: 22px; color: #3D4452">packages/ui의 d.ts가 생성되지 않아 앱에서 모듈 타입을 any로 추론합니다. tsconfig의 declaration 옵션과 build 순서를 확인해야 합니다…</blockquote>
+<button type="button" aria-expanded="false" style="align-self: flex-start; height: 28px; padding: 0; border: 0; background: transparent; color: #2348C4; font-family: inherit; font-size: 13px; font-weight: 500; cursor: pointer">원문 펼치기</button>
+</figure>
+<div style="display: flex; justify-content: flex-end; gap: 8px">
+<button type="button" style="height: 32px; padding: 0 12px; border: 1px solid #C9CED6; border-radius: 6px; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 14px; font-weight: 500; cursor: pointer">수정</button>
+<button type="button" style="height: 32px; padding: 0 12px; border: 1px solid #C9CED6; border-radius: 6px; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 14px; font-weight: 500; cursor: pointer">버리기</button>
+<button type="button" style="height: 32px; padding: 0 16px; border: 0; border-radius: 6px; background: #2A55D4; color: #FFFFFF; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer">저장</button>
+</div>
+</div>
+</article>
+<article style="display: flex; gap: 12px; padding: 16px 16px 14px; border-bottom: 1px solid #E3E6EB">
+<span aria-hidden="true" style="flex: 0 0 auto; display: flex; align-items: center; justify-content: center; width: 16px; height: 16px; margin-top: 3px; border-radius: 4px; background: #2A55D4"><svg width="10" height="10" viewBox="0 0 10 10"><path d="m2 5.2 2 2 4-4.4" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap">
+<span style="display: flex; align-items: center; gap: 10px"><span style="display: inline-flex; align-items: center; gap: 5px; height: 22px; padding: 0 7px 0 6px; border-radius: 4px; background: #EEF0F3; color: #3D4452; font-size: 12px; font-weight: 600"><svg width="13" height="13" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5.5" cy="5" r="1.75"></circle><circle cx="5.5" cy="15" r="1.75"></circle><circle cx="14.5" cy="15" r="1.75"></circle><path d="M5.5 6.75v6.5M14.5 13.25V8.5A2.5 2.5 0 0 0 12 6H9.5M11 4.5 9.5 6 11 7.5"></path></svg>PR 리뷰</span><span style="font-size: 13px; color: #646B7A; font-variant-numeric: tabular-nums">어제 오후 6:05</span></span>
+<a href="https://github.com" style="display: inline-flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 500; text-decoration: none">PR #482 코멘트 열기<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">(새 탭)</span><svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4.5H5.5A1.5 1.5 0 0 0 4 6v8.5A1.5 1.5 0 0 0 5.5 16H14a1.5 1.5 0 0 0 1.5-1.5V12M11 4h5v5M16 4l-7 7"></path></svg></a>
+</div>
+<p style="margin: 0; font-size: 15px; line-height: 24px; font-weight: 500">리뷰에서 "이 effect는 이벤트 핸들러로 옮기는 게 맞다" 지적</p>
+<div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap">
+<span style="display: inline-flex; align-items: center; height: 22px; padding: 0 7px; border-radius: 4px; background: #F1F3F6; color: #4B5262; font-size: 12px; font-weight: 500"><span aria-hidden="true" style="color: #8A919E">#</span>useEffect</span>
+<span style="display: inline-flex; align-items: center; gap: 4px; height: 22px; margin-left: 4px; padding: 0 8px 0 5px; border-radius: 999px; background: #ECF1FE; color: #2246B8; font-size: 12px; font-weight: 600"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="5.9"></circle><path d="M5.5 5.6a1.55 1.55 0 1 1 2.2 1.4c-.45.22-.7.55-.7 1.05v.2"></path><path d="M7 10.1h.01" stroke-width="1.8"></path></svg>미해결</span>
+</div>
+<figure style="margin: 2px 0 0; display: flex; flex-direction: column; gap: 4px; padding: 10px 12px; border-radius: 6px; background: #F6F7F9">
+<figcaption style="font-size: 12px; line-height: 16px; font-weight: 600; color: #646B7A">발췌</figcaption>
+<blockquote style="margin: 0; font-size: 14px; line-height: 22px; color: #3D4452">사용자 클릭에 대한 반응이라면 effect가 아니라 핸들러에서 처리해야 렌더링 후…</blockquote>
+</figure>
+<p style="margin: 0; display: flex; align-items: center; gap: 6px; font-size: 13px; line-height: 20px; color: #4B5262"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" style="flex: 0 0 auto; color: #5B6475"><circle cx="10" cy="10" r="7.25"></circle><path d="M10 9v4.5M10 6.5h.01" stroke-width="1.8"></path></svg>같은 모름 로그가 이미 있어요<a href="S02-detail.dc.html" style="font-weight: 500; text-decoration: none">열기</a></p>
+<div style="display: flex; justify-content: flex-end; gap: 8px">
+<button type="button" style="height: 32px; padding: 0 12px; border: 1px solid #C9CED6; border-radius: 6px; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 14px; font-weight: 500; cursor: pointer">수정</button>
+<button type="button" style="height: 32px; padding: 0 12px; border: 1px solid #C9CED6; border-radius: 6px; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 14px; font-weight: 500; cursor: pointer">버리기</button>
+<button type="button" style="height: 32px; padding: 0 16px; border: 0; border-radius: 6px; background: #2A55D4; color: #FFFFFF; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer">저장</button>
+</div>
+</div>
+</article>
+<article style="display: flex; gap: 12px; padding: 16px 16px 16px; background: #FBFBFC">
+<span aria-hidden="true" style="flex: 0 0 auto; width: 16px; height: 16px; margin-top: 3px; box-sizing: border-box; border: 1.5px solid #8A919E; border-radius: 4px; background: #FFFFFF"></span>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap">
+<span style="display: inline-flex; align-items: center; gap: 5px; height: 22px; padding: 0 7px 0 6px; border-radius: 4px; background: #EEF0F3; color: #3D4452; font-size: 12px; font-weight: 600"><svg width="13" height="13" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5 7.5 10 4 13.5M9.5 14h6.5"></path></svg>Claude Code</span>
+<span style="font-size: 13px; color: #646B7A; font-variant-numeric: tabular-nums">1월 6일 (수) 오전 10:12</span>
+<span style="font-size: 13px; font-weight: 600; color: #3D4452">· 수정 중</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 13px; line-height: 18px; font-weight: 600; color: #3D4452">날짜</span>
+<button type="button" aria-label="날짜, 1월 6일 (수)" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px 0 12px; border: 1px solid #8A919E; border-radius: 6px; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 14px; font-variant-numeric: tabular-nums; cursor: pointer">1월 6일 (수)<svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="m6 8 4 4 4-4"></path></svg></button>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="s08-sit" style="font-size: 13px; line-height: 18px; font-weight: 600; color: #3D4452">상황 <span aria-hidden="true" style="color: #646B7A">*</span></label>
+<textarea id="s08-sit" rows="1" required style="display: block; width: 100%; max-width: 680px; box-sizing: border-box; margin: 0; padding: 8px 12px; border: 1px solid #2A55D4; border-radius: 6px; box-shadow: 0 0 0 1px #2A55D4; outline: 0; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 15px; line-height: 24px; resize: none">Next.js 미들웨어에서 쿠키를 못 읽음</textarea>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="s08-kw" style="font-size: 13px; line-height: 18px; font-weight: 600; color: #3D4452">키워드</label>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; max-width: 680px; min-height: 40px; padding: 6px 8px; box-sizing: border-box; border: 1px solid #8A919E; border-radius: 6px; background: #FFFFFF">
+<span style="display: inline-flex; align-items: center; gap: 2px; height: 26px; padding: 0 2px 0 8px; border-radius: 4px; background: #F1F3F6; color: #3D4452; font-size: 13px; font-weight: 500"><span aria-hidden="true" style="color: #8A919E">#</span>미들웨어<button type="button" aria-label="미들웨어 키워드 빼기" style="display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; padding: 0; border: 0; background: transparent; color: #646B7A; cursor: pointer"><svg width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5.5 5.5 9 9M14.5 5.5l-9 9"></path></svg></button></span>
+<span style="display: inline-flex; align-items: center; gap: 2px; height: 26px; padding: 0 2px 0 8px; border-radius: 4px; background: #F1F3F6; color: #3D4452; font-size: 13px; font-weight: 500"><span aria-hidden="true" style="color: #8A919E">#</span>쿠키<button type="button" aria-label="쿠키 키워드 빼기" style="display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; padding: 0; border: 0; background: transparent; color: #646B7A; cursor: pointer"><svg width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5.5 5.5 9 9M14.5 5.5l-9 9"></path></svg></button></span>
+<input id="s08-kw" placeholder="키워드 추가" style="flex: 1; min-width: 80px; height: 26px; padding: 0 4px; border: 0; outline: 0; background: transparent; color: #16181D; font-family: inherit; font-size: 14px">
+</div>
+</div>
+<fieldset style="margin: 0; padding: 0; border: 0; display: flex; align-items: center; gap: 16px">
+<legend style="float: left; margin-right: 8px; padding: 0; font-size: 13px; font-weight: 600; color: #3D4452">상태</legend>
+<label style="display: flex; align-items: center; gap: 6px; min-height: 32px; font-size: 14px; cursor: pointer"><span aria-hidden="true" style="display: flex; align-items: center; justify-content: center; width: 16px; height: 16px; box-sizing: border-box; border: 1.5px solid #2A55D4; border-radius: 999px"><span style="width: 8px; height: 8px; border-radius: 999px; background: #2A55D4"></span></span><input type="radio" name="s08-status" checked style="position: absolute; opacity: 0; width: 1px; height: 1px">미해결</label>
+<label style="display: flex; align-items: center; gap: 6px; min-height: 32px; font-size: 14px; cursor: pointer"><span aria-hidden="true" style="width: 16px; height: 16px; box-sizing: border-box; border: 1.5px solid #8A919E; border-radius: 999px; background: #FFFFFF"></span><input type="radio" name="s08-status" style="position: absolute; opacity: 0; width: 1px; height: 1px">해결</label>
+</fieldset>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="s08-next" style="font-size: 13px; line-height: 18px; font-weight: 600; color: #3D4452">다음 행동</label>
+<textarea id="s08-next" rows="1" style="display: block; width: 100%; max-width: 680px; box-sizing: border-box; margin: 0; padding: 8px 12px; border: 1px solid #8A919E; border-radius: 6px; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 15px; line-height: 24px; resize: none">공식 문서 cookies() 예제 확인</textarea>
+</div>
+<div style="display: flex; justify-content: flex-end; align-items: center; gap: 8px">
+<button type="button" style="height: 32px; padding: 0 12px; border: 0; border-radius: 6px; background: transparent; color: #3D4452; font-family: inherit; font-size: 14px; font-weight: 500; cursor: pointer">취소</button>
+<button type="button" style="display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 8px 0 14px; border: 0; border-radius: 6px; background: #2A55D4; color: #FFFFFF; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer">저장<kbd style="display: inline-flex; align-items: center; height: 20px; padding: 0 5px; border-radius: 4px; background: rgba(255,255,255,0.18); color: #FFFFFF; font-family: inherit; font-size: 12px; font-weight: 500">Ctrl+Enter</kbd></button>
+</div>
+</div>
+</article>
+</div>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1240}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

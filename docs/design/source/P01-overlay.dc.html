@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>P01 빠른 입력 (오버레이) · 모름지기</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Pretendard';src:url(/_blob/d6a7335d1dba51b0f1fb102454f596df) format('woff2');font-weight:45 920;font-display:swap}
+body{margin:0}
+a{color:#2348C4}a:hover{color:#1B3A9F}
+input::placeholder,textarea::placeholder{color:#646B7A;opacity:1}
+</style>
+</helmet>
+<div style="position: relative; height: 100vh; overflow: hidden; background: #FFFFFF; color: #16181D; font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif; word-break: keep-all">
+<div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none">
+<dc-import name="S03-review" hint-size="100%,900px"></dc-import>
+</div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(22, 24, 29, 0.36)"></div>
+<div role="dialog" aria-modal="true" aria-labelledby="p01-title" style="position: absolute; top: 15vh; left: 50%; transform: translateX(-50%); width: min(560px, calc(100% - 32px)); box-sizing: border-box; display: flex; flex-direction: column; gap: 12px; padding: 14px 16px 16px; border-radius: 12px; background: #FFFFFF; box-shadow: 0 2px 6px rgba(16, 24, 40, 0.08), 0 16px 40px rgba(16, 24, 40, 0.20)">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-left: 4px">
+<h2 id="p01-title" style="margin: 0; font-size: 15px; line-height: 22px; font-weight: 600">새 모름 로그</h2>
+<a href="S03-review.dc.html" aria-label="닫기" style="display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 6px; color: #4B5262"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m5.5 5.5 9 9M14.5 5.5l-9 9"></path></svg></a>
+</div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 8px; padding: 12px 12px 8px 14px; border: 1px solid #2A55D4; border-radius: 10px; box-shadow: 0 0 0 1px #2A55D4; background: #FFFFFF">
+<textarea rows="1" aria-label="상황" placeholder="무엇에 막혔나요? 한 줄이면 충분해요" style="display: block; width: 100%; box-sizing: border-box; margin: 0; padding: 0; border: 0; outline: 0; resize: none; background: transparent; color: #16181D; font-family: inherit; font-size: 17px; line-height: 26px">Dockerfile 고칠 때마다 `npm install` 다시 돎</textarea>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-height: 32px">
+<span style="display: inline-flex; align-items: center; gap: 2px; height: 26px; padding: 0 2px 0 8px; border-radius: 4px; background: #F1F3F6; color: #3D4452; font-size: 13px; font-weight: 500"><span aria-hidden="true" style="color: #8A919E">#</span>레이어 캐시<button type="button" aria-label="레이어 캐시 키워드 빼기" style="display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; padding: 0; border: 0; border-radius: 3px; background: transparent; color: #646B7A; cursor: pointer"><svg width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m5.5 5.5 9 9M14.5 5.5l-9 9"></path></svg></button></span>
+<span style="position: relative; display: inline-flex; align-items: center; height: 26px; padding-left: 4px; font-size: 14px; color: #16181D">dock<span aria-hidden="true" style="width: 2px; height: 18px; margin-left: 1px; background: #2A55D4"></span></span>
+<input aria-label="키워드" aria-expanded="true" aria-controls="p01-ac" style="flex: 1; min-width: 40px; height: 26px; padding: 0; border: 0; outline: 0; background: transparent; font-family: inherit; font-size: 14px">
+</div>
+<ul id="p01-ac" role="listbox" aria-label="키워드 자동완성" style="align-self: flex-start; width: 240px; margin: 0 0 4px 108px; padding: 4px; list-style: none; box-sizing: border-box; border: 1px solid #E3E6EB; border-radius: 8px; background: #FFFFFF; box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06), 0 6px 16px rgba(16, 24, 40, 0.12)">
+<li role="option" aria-selected="true" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 34px; padding: 0 10px; border-radius: 6px; background: #ECF1FE; color: #16181D; font-size: 14px"><span><b style="font-weight: 600">Dock</b>er</span><span style="color: #4B5262; font-size: 12px; font-variant-numeric: tabular-nums">7</span></li>
+<li role="option" aria-selected="false" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 34px; padding: 0 10px; border-radius: 6px; color: #16181D; font-size: 14px"><span><b style="font-weight: 600">dock</b>er compose</span><span style="color: #646B7A; font-size: 12px; font-variant-numeric: tabular-nums">2</span></li>
+</ul>
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 2px 0 4px">
+<span style="display: flex; align-items: center; gap: 6px; color: #646B7A; font-size: 12px"><kbd style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 5px; box-sizing: border-box; border: 1px solid #D3D8E0; border-bottom-width: 2px; border-radius: 4px; background: #FFFFFF; color: #4B5262; font-family: inherit; font-size: 12px; font-weight: 500">Esc</kbd>닫기</span>
+<div style="display: flex; align-items: center; gap: 12px">
+<span style="display: flex; align-items: center; gap: 6px; color: #646B7A; font-size: 12px; white-space: nowrap"><kbd style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 5px; box-sizing: border-box; border: 1px solid #D3D8E0; border-bottom-width: 2px; border-radius: 4px; background: #FFFFFF; color: #4B5262; font-family: inherit; font-size: 12px; font-weight: 500">Ctrl+Enter</kbd>저장</span>
+<a href="S03-review.dc.html" style="display: inline-flex; align-items: center; height: 32px; padding: 0 16px; border-radius: 6px; background: #2A55D4; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600">저장</a>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>S03 주간 점검 · 모름지기</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Pretendard';src:url(/_blob/d6a7335d1dba51b0f1fb102454f596df) format('woff2');font-weight:45 920;font-display:swap}
+body{margin:0}
+a{color:#2348C4}a:hover{color:#1B3A9F}
+input::placeholder,textarea::placeholder{color:#646B7A;opacity:1}
+</style>
+</helmet>
+<div style="min-height: 100vh; display: flex; flex-wrap: wrap; background: #FFFFFF; color: #16181D; font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif; word-break: keep-all">
+<nav aria-label="주 메뉴" style="flex: 1 0 240px; box-sizing: border-box; padding: 20px 12px 16px; background: #F6F7F9; display: flex; flex-direction: column; justify-content: space-between; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<a href="Main.dc.html" style="align-self: flex-start; display: flex; align-items: flex-start; gap: 3px; padding: 2px 10px; color: #16181D; text-decoration: none; font-size: 18px; line-height: 26px; font-weight: 700; letter-spacing: -0.02em">모름지기<span aria-hidden="true" style="width: 5px; height: 5px; margin-top: 5px; border-radius: 1px; background: #2A55D4"></span></a>
+<a href="P01-overlay.dc.html" style="display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 8px 0 10px; box-sizing: border-box; border: 1px solid #D3D8E0; border-radius: 6px; background: #FFFFFF; color: #16181D; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M10 4.5v11M4.5 10h11"></path></svg><span style="flex: 1">새 모름 로그</span><kbd style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 5px; box-sizing: border-box; border: 1px solid #D3D8E0; border-bottom-width: 2px; border-radius: 4px; background: #FFFFFF; color: #4B5262; font-family: inherit; font-size: 12px; font-weight: 500">N</kbd></a>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="M7.5 5.5h8.5M7.5 10h8.5M7.5 14.5h8.5"></path><path d="M4 5.5h.01M4 10h.01M4 14.5h.01" stroke-width="2"></path></svg>모름 로그</a>
+<a href="S03-review.dc.html" aria-current="page" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; background: #E6ECFB; color: #2246B8; text-decoration: none; font-size: 14px; font-weight: 600"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="4.5" width="13" height="12" rx="2"></rect><path d="M3.5 8.5h13M7 3v3M13 3v3M7.75 12.5l1.5 1.5 3-3"></path></svg>주간 점검</a>
+<a href="S04-achievements.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="M11.5 3H6a1.5 1.5 0 0 0-1.5 1.5v11A1.5 1.5 0 0 0 6 17h8a1.5 1.5 0 0 0 1.5-1.5V7z"></path><path d="M11.5 3v4h4M7.5 10.5h5M7.5 13.5h3.5"></path></svg>성과 로그</a>
+<a href="S05-stats.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="M4 3.5v13"></path><rect x="6.75" y="5" width="6.5" height="2.5" rx="1"></rect><rect x="6.75" y="9" width="9.5" height="2.5" rx="1"></rect><rect x="6.75" y="13" width="4.5" height="2.5" rx="1"></rect></svg>키워드 통계</a>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<a href="S07-import.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="M10 3.5v8.5M6.75 8.75 10 12l3.25-3.25M3.5 12.5v2A1.5 1.5 0 0 0 5 16h10a1.5 1.5 0 0 0 1.5-1.5v-2"></path></svg>가져오기</a>
+<a href="S06-export.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="M10 12V3.5M6.75 6.75 10 3.5l3.25 3.25M3.5 12.5v2A1.5 1.5 0 0 0 5 16h10a1.5 1.5 0 0 0 1.5-1.5v-2"></path></svg>내보내기</a>
+<a href="S09-settings.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="M3.5 6.5h7M14.5 6.5h2M3.5 13.5h2M9.5 13.5h7"></path><circle cx="12.5" cy="6.5" r="2"></circle><circle cx="7.5" cy="13.5" r="2"></circle></svg>설정</a>
+<div style="height: 1px; margin: 8px 4px; background: #E3E6EB"></div>
+<a href="P02-shortcuts.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 8px 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><rect x="2.5" y="5" width="15" height="10" rx="2"></rect><path d="M7 12h6"></path><path d="M5.75 8.5h.01M8.6 8.5h.01M11.4 8.5h.01M14.25 8.5h.01" stroke-width="2"></path></svg><span style="flex: 1">단축키</span><kbd style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 5px; box-sizing: border-box; border: 1px solid #D3D8E0; border-bottom-width: 2px; border-radius: 4px; background: #FFFFFF; color: #4B5262; font-family: inherit; font-size: 12px; font-weight: 500">?</kbd></a>
+<a href="S00-login.dc.html" style="display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 10px; border-radius: 6px; color: #3D4452; text-decoration: none; font-size: 14px; font-weight: 500"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="M8 16.5H5.5A1.5 1.5 0 0 1 4 15V5a1.5 1.5 0 0 1 1.5-1.5H8M12.5 13.5 16 10l-3.5-3.5M16 10H8"></path></svg>로그아웃</a>
+</div>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 28px 40px 56px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px">
+<h1 style="margin: 0; font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.01em">주간 점검</h1>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap">
+<button type="button" style="display: inline-flex; align-items: center; gap: 4px; height: 32px; padding: 0 12px 0 6px; border: 1px solid #C9CED6; border-radius: 6px; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 14px; font-weight: 500; cursor: pointer"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #4B5262"><path d="m12 5-5 5 5 5"></path></svg>이전 주</button>
+<span style="font-size: 16px; line-height: 24px; font-weight: 600; font-variant-numeric: tabular-nums">1월 3일 (일) – 9일 (토)</span>
+<button type="button" disabled style="display: inline-flex; align-items: center; gap: 4px; height: 32px; padding: 0 6px 0 12px; border: 1px solid #E3E6EB; border-radius: 6px; background: #FFFFFF; color: #9AA0AC; font-family: inherit; font-size: 14px; font-weight: 500">다음 주<svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 5 5 5-5 5"></path></svg></button>
+</div>
+<span style="font-size: 13px; color: #4B5262">성과 아직 없음</span>
+</div>
+<p style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; font-size: 14px; line-height: 22px; color: #4B5262; font-variant-numeric: tabular-nums">
+<span>모름 로그 <b style="font-weight: 600; color: #16181D">5</b></span><span aria-hidden="true" style="color: #9AA0AC">·</span><span>해결 <b style="font-weight: 600; color: #16181D">3</b></span><span aria-hidden="true" style="color: #9AA0AC">·</span><span>미해결 <b style="font-weight: 600; color: #16181D">2</b></span><span aria-hidden="true" style="color: #9AA0AC">·</span><span>키워드 없음 <b style="font-weight: 600; color: #16181D">1</b></span>
+</p>
+<div style="height: 1px; margin: 8px 0 8px; background: #E3E6EB"></div>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px">
+<section aria-labelledby="s03-list" style="flex: 55 1 420px; min-width: 0; display: flex; flex-direction: column">
+<h2 id="s03-list" style="margin: 0 0 8px; font-size: 17px; line-height: 26px; font-weight: 600">이번 주 모름 로그</h2>
+<div style="border-top: 1px solid #D9DDE3">
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="5">
+<div style="display: flex; flex-direction: column; gap: 2px; padding: 9px 12px 9px; border-bottom: 1px solid #EEF0F3">
+<div style="display: flex; align-items: center; gap: 12px; min-width: 0">
+<span style="flex: 0 0 72px; display: flex">
+<sc-if value="{{ r.open }}" hint-placeholder-val="{{ true }}"><span style="display: inline-flex; align-items: center; gap: 4px; height: 22px; padding: 0 8px 0 5px; border-radius: 999px; background: #ECF1FE; color: #2246B8; font-size: 12px; font-weight: 600; white-space: nowrap"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="5.9"></circle><path d="M5.5 5.6a1.55 1.55 0 1 1 2.2 1.4c-.45.22-.7.55-.7 1.05v.2"></path><path d="M7 10.1h.01" stroke-width="1.8"></path></svg>미해결</span></sc-if>
+<sc-if value="{{ r.done }}" hint-placeholder-val="{{ false }}"><span style="display: inline-flex; align-items: center; gap: 4px; height: 22px; padding: 0 8px 0 5px; color: #5B6372; font-size: 12px; font-weight: 500; white-space: nowrap"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="6.5" fill="#7A8291"></circle><path d="m4.3 7.1 1.8 1.8 3.6-3.7" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>해결</span></sc-if>
+</span>
+<span style="flex: 0 0 92px; color: #646B7A; font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap">{{ r.d }}</span>
+<sc-if value="{{ r.open }}" hint-placeholder-val="{{ true }}"><a href="S02-detail.dc.html" style="flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: #16181D; font-size: 15px; line-height: 22px; font-weight: 500; text-decoration: none"><sc-for list="{{ r.parts }}" as="p" hint-placeholder-count="1"><sc-if value="{{ p.code }}"><code style="padding: 1px 5px; border-radius: 4px; background: #F1F3F6; color: inherit; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px">{{ p.text }}</code></sc-if><sc-if value="{{ p.plain }}">{{ p.text }}</sc-if></sc-for></a></sc-if>
+<sc-if value="{{ r.done }}" hint-placeholder-val="{{ false }}"><a href="S02-detail.dc.html" style="flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: #4B5262; font-size: 15px; line-height: 22px; font-weight: 400; text-decoration: none"><sc-for list="{{ r.parts }}" as="p" hint-placeholder-count="1"><sc-if value="{{ p.code }}"><code style="padding: 1px 5px; border-radius: 4px; background: #F1F3F6; color: inherit; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px">{{ p.text }}</code></sc-if><sc-if value="{{ p.plain }}">{{ p.text }}</sc-if></sc-for></a></sc-if>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; min-height: 28px">
+<span style="flex: 0 0 72px"></span>
+<span style="flex: 1; min-width: 0; display: flex; align-items: center; gap: 6px; overflow: hidden">
+<sc-for list="{{ r.kw }}" as="k" hint-placeholder-count="2"><a href="Main.dc.html" style="display: inline-flex; align-items: center; height: 22px; padding: 0 7px; border-radius: 4px; background: #F1F3F6; color: #4B5262; font-size: 12px; font-weight: 500; text-decoration: none; white-space: nowrap"><span aria-hidden="true" style="color: #8A919E">#</span>{{ k.n }}</a></sc-for>
+<sc-if value="{{ r.noKw }}" hint-placeholder-val="{{ false }}"><span style="font-size: 12px; color: #646B7A">(키워드 없음)</span></sc-if>
+</span>
+<sc-if value="{{ r.idle }}" hint-placeholder-val="{{ false }}"><button type="button" style="height: 28px; padding: 0 12px; border: 1px solid #C9CED6; border-radius: 6px; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 13px; font-weight: 500; cursor: pointer">해결</button></sc-if>
+<sc-if value="{{ r.expanded }}" hint-placeholder-val="{{ false }}"><button type="button" aria-expanded="true" style="height: 28px; padding: 0 12px; border: 1px solid #2A55D4; border-radius: 6px; background: #ECF1FE; color: #2246B8; font-family: inherit; font-size: 13px; font-weight: 600; cursor: pointer">해결</button></sc-if>
+</div>
+</div>
+<sc-if value="{{ r.expanded }}" hint-placeholder-val="{{ false }}">
+<div style="margin: 0 0 10px; padding: 16px 16px 14px; border-radius: 8px; background: #F6F7F9; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 15px; line-height: 24px; font-weight: 500; overflow-wrap: anywhere">리뷰에서 "이 훅은 책임이 너무 많다" 지적</p>
+<p style="margin: 0; font-size: 13px; line-height: 20px; color: #4B5262">다음 행동: FF 응집도 편 읽고 사수에게 질문</p>
+<label for="s03-res" style="margin-top: 6px; font-size: 13px; line-height: 18px; font-weight: 600; color: #3D4452">해결 내용 (선택)</label>
+<div style="position: relative">
+<textarea id="s03-res" rows="2" placeholder="어떻게 풀었는지 한 줄이면 다음에 바로 떠올라요" style="display: block; width: 100%; box-sizing: border-box; margin: 0; padding: 8px 12px; border: 1px solid #2A55D4; border-radius: 6px; box-shadow: 0 0 0 1px #2A55D4; outline: 0; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 15px; line-height: 24px; resize: none">조회·변환 훅을 2개로 나눔</textarea>
+<span aria-hidden="true" style="position: absolute; left: 167px; top: 11px; width: 2px; height: 18px; background: #2A55D4"></span>
+</div>
+<div style="display: flex; justify-content: flex-end; gap: 8px; margin-top: 2px">
+<button type="button" style="height: 32px; padding: 0 12px; border: 0; border-radius: 6px; background: transparent; color: #3D4452; font-family: inherit; font-size: 14px; font-weight: 500; cursor: pointer">취소</button>
+<button type="button" style="display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 8px 0 12px; border: 1px solid #2A55D4; border-radius: 6px; background: #FFFFFF; color: #2246B8; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer">해결로 바꾸기<kbd style="display: inline-flex; align-items: center; height: 20px; padding: 0 5px; border: 1px solid #D3D8E0; border-radius: 4px; background: #F6F7F9; color: #4B5262; font-family: inherit; font-size: 12px; font-weight: 500">Ctrl+Enter</kbd></button>
+</div>
+</div>
+</sc-if>
+</sc-for>
+</div>
+</section>
+<section aria-labelledby="s03-ach" style="flex: 45 1 360px; min-width: 0; position: sticky; top: 24px; display: flex; flex-direction: column; gap: 16px">
+<h2 id="s03-ach" style="margin: 0; font-size: 17px; line-height: 26px; font-weight: 600">성과 로그</h2>
+<div style="border-radius: 8px; background: #F6F7F9">
+<button type="button" aria-expanded="true" style="width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border: 0; background: transparent; color: #16181D; font-family: inherit; font-size: 14px; font-weight: 600; text-align: left; cursor: pointer"><span>글감: 이번 주 해결한 모름 로그 (3)</span><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #4B5262"><path d="m5 12.5 5-5 5 5"></path></svg></button>
+<ul style="list-style: none; margin: 0; padding: 0 14px 14px; display: flex; flex-direction: column; gap: 12px">
+<li><a href="S02-detail.dc.html" style="display: flex; flex-direction: column; gap: 2px; color: #16181D; text-decoration: none"><span style="display: flex; align-items: baseline; gap: 10px; min-width: 0"><span style="flex: 0 0 auto; font-size: 13px; color: #646B7A; font-variant-numeric: tabular-nums">1월 4일 (월)</span><span style="min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 14px; line-height: 22px">모노레포에서 공통 UI 패키지 수정이 앱에 반영 안 됨</span></span><span style="overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 13px; line-height: 20px; color: #4B5262">해결: 패키지 build 후 앱 실행 순서 문제</span></a></li>
+<li><a href="S02-detail.dc.html" style="display: flex; flex-direction: column; gap: 2px; color: #16181D; text-decoration: none"><span style="display: flex; align-items: baseline; gap: 10px; min-width: 0"><span style="flex: 0 0 auto; font-size: 13px; color: #646B7A; font-variant-numeric: tabular-nums">1월 5일 (화)</span><span style="min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 14px; line-height: 22px"><code style="padding: 1px 4px; border-radius: 4px; background: #E9ECF1; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px">Dockerfile</code> 고칠 때마다 <code style="padding: 1px 4px; border-radius: 4px; background: #E9ECF1; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px">npm install</code> 다시 돎</span></span><span style="overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 13px; line-height: 20px; color: #4B5262">해결: package.json 먼저 COPY</span></a></li>
+<li><a href="S02-detail.dc.html" style="display: flex; flex-direction: column; gap: 2px; color: #16181D; text-decoration: none"><span style="display: flex; align-items: baseline; gap: 10px; min-width: 0"><span style="flex: 0 0 auto; font-size: 13px; color: #646B7A; font-variant-numeric: tabular-nums">어제</span><span style="min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 14px; line-height: 22px"><code style="padding: 1px 4px; border-radius: 4px; background: #E9ECF1; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px">useEffect</code> 의존성 배열 경고가 계속 남음</span></span><span style="overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 13px; line-height: 20px; color: #4B5262">해결: 콜백을 useCallback으로 감쌈</span></a></li>
+</ul>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px; margin-top: 4px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="s03-what" style="font-size: 13px; line-height: 18px; font-weight: 600; color: #3D4452">무엇을 <span aria-hidden="true" style="color: #646B7A">*</span></label>
+<textarea id="s03-what" rows="2" required placeholder="이번 주에 한 일 한 줄" style="display: block; width: 100%; box-sizing: border-box; margin: 0; padding: 8px 12px; border: 1px solid #8A919E; border-radius: 6px; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 15px; line-height: 24px; resize: none">앱 2개의 버튼·모달을 공통 UI 패키지로 옮김</textarea>
+<span style="align-self: flex-end; font-size: 12px; color: #646B7A; font-variant-numeric: tabular-nums">26/300</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="s03-why" style="font-size: 13px; line-height: 18px; font-weight: 600; color: #3D4452">왜</label>
+<textarea id="s03-why" rows="2" placeholder="왜 필요했나요? 문제 상황" aria-describedby="s03-why-hint" style="display: block; width: 100%; box-sizing: border-box; margin: 0; padding: 8px 12px; border: 1px solid #8A919E; border-radius: 6px; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 15px; line-height: 24px; resize: none"></textarea>
+<div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px">
+<span id="s03-why-hint" style="display: flex; align-items: flex-start; gap: 6px; font-size: 13px; line-height: 20px; color: #4B5262"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 2px; color: #5B6475"><circle cx="10" cy="10" r="7.25"></circle><path d="M10 9v4.5M10 6.5h.01" stroke-width="1.8"></path></svg>비워 두면 이력서로 내보낼 때 '문제' 줄이 빠져요</span>
+<span style="flex: 0 0 auto; font-size: 12px; line-height: 20px; color: #646B7A; font-variant-numeric: tabular-nums">0/300</span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="s03-result" style="font-size: 13px; line-height: 18px; font-weight: 600; color: #3D4452">결과·수치</label>
+<textarea id="s03-result" rows="2" placeholder="전과 후, 횟수, 걸린 시간" style="display: block; width: 100%; box-sizing: border-box; margin: 0; padding: 8px 12px; border: 1px solid #8A919E; border-radius: 6px; background: #FFFFFF; color: #16181D; font-family: inherit; font-size: 15px; line-height: 24px; resize: none">중복 컴포넌트 12개 제거</textarea>
+<span style="align-self: flex-end; font-size: 12px; color: #646B7A; font-variant-numeric: tabular-nums">14/300</span>
+</div>
+<div style="display: flex; justify-content: flex-end">
+<button type="button" style="display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 10px 0 16px; border: 0; border-radius: 6px; background: #2A55D4; color: #FFFFFF; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer">저장<kbd style="display: inline-flex; align-items: center; height: 20px; padding: 0 5px; border-radius: 4px; background: rgba(255,255,255,0.18); color: #FFFFFF; font-family: inherit; font-size: 12px; font-weight: 500">Ctrl+Enter</kbd></button>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1000}}'>
+class Component extends DCLogic {
+  split(s) {
+    return s.split('`').map(function (t, i) {
+      return { text: t, code: i % 2 === 1, plain: i % 2 === 0 && t.length > 0 };
+    });
+  }
+  row(st, d, s, kw, expanded) {
+    return {
+      open: st === 'u', done: st === 'r', d: d, parts: this.split(s),
+      kw: kw.map(function (n) { return { n: n }; }), noKw: kw.length === 0,
+      idle: st === 'u' && !expanded, expanded: !!expanded
+    };
+  }
+  renderVals() {
+    var r = this.row.bind(this);
+    return {
+      rows: [
+        r('r', '1월 4일 (월)', '모노레포에서 공통 UI 패키지 수정이 앱에 반영 안 됨', ['workspace 의존성', '빌드 순서']),
+        r('r', '1월 5일 (화)', '`Dockerfile` 고칠 때마다 `npm install` 다시 돎', ['레이어 캐시', 'COPY 순서']),
+        r('u', '1월 6일 (수)', '리뷰에서 "이 훅은 책임이 너무 많다" 지적', ['응집도', '훅 분리 기준'], true),
+        r('r', '어제', '`useEffect` 의존성 배열 경고가 계속 남음', ['리액트 훅']),
+        r('u', '오늘', '배포 후 환경 변수가 안 읽힘', [])
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

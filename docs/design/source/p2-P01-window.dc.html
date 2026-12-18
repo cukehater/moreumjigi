@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>P01 빠른 입력 미니 창 · 모름지기</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Pretendard';src:url(/_blob/d6a7335d1dba51b0f1fb102454f596df) format('woff2');font-weight:45 920;font-display:swap}
+body{margin:0}
+input::placeholder,textarea::placeholder{color:#646B7A;opacity:1}
+</style>
+</helmet>
+<div style="width: 720px; height: 560px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 36px; padding: 40px 80px; background: #E4E7EC; color: #16181D; font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif; word-break: keep-all">
+<div style="width: 560px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; color: #3D4452">기본 · Ctrl+Alt+M으로 연 직후</span>
+<div role="dialog" aria-label="모름지기 · 새 모름 로그" style="position: relative; display: flex; flex-direction: column; gap: 8px; padding: 12px 16px 12px; border: 1px solid #2A55D4; border-radius: 10px; box-shadow: 0 0 0 1px #2A55D4, 0 2px 6px rgba(16, 24, 40, 0.10), 0 16px 36px rgba(16, 24, 40, 0.18); background: #FFFFFF">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<span style="display: flex; align-items: flex-start; gap: 6px; font-size: 13px; line-height: 20px; font-weight: 600; color: #3D4452"><span aria-hidden="true" style="width: 4px; height: 4px; margin-top: 4px; border-radius: 1px; background: #2A55D4"></span>모름지기 · 새 모름 로그</span>
+<span style="display: flex; align-items: center; gap: 6px; color: #646B7A; font-size: 12px"><kbd style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 5px; box-sizing: border-box; border: 1px solid #D3D8E0; border-bottom-width: 2px; border-radius: 4px; background: #FFFFFF; color: #4B5262; font-family: inherit; font-size: 12px; font-weight: 500">Esc</kbd>닫기</span>
+</div>
+<div style="position: relative">
+<span aria-hidden="true" style="position: absolute; left: 0; top: 3px; width: 2px; height: 20px; background: #2A55D4"></span>
+<textarea rows="1" aria-label="상황" placeholder="무엇에 막혔나요? 한 줄이면 충분해요" style="display: block; width: 100%; box-sizing: border-box; margin: 0; padding: 0; border: 0; outline: 0; resize: none; background: transparent; color: #16181D; font-family: inherit; font-size: 17px; line-height: 26px"></textarea>
+</div>
+<div style="display: flex; align-items: center; gap: 12px">
+<label style="flex: 1; min-width: 0; display: flex; align-items: center; gap: 4px; height: 28px; color: #8A919E; font-size: 14px"><span aria-hidden="true">#</span><input aria-label="키워드" placeholder="키워드 (선택)" style="flex: 1; min-width: 0; padding: 0; border: 0; outline: 0; background: transparent; color: #16181D; font-family: inherit; font-size: 14px"></label>
+<span style="display: flex; align-items: center; gap: 6px; color: #646B7A; font-size: 12px; white-space: nowrap"><kbd style="display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 5px; box-sizing: border-box; border: 1px solid #D3D8E0; border-bottom-width: 2px; border-radius: 4px; background: #FFFFFF; color: #4B5262; font-family: inherit; font-size: 12px; font-weight: 500">Enter</kbd>저장</span>
+</div>
+</div>
+</div>
+<div style="width: 560px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 600; color: #3D4452">저장 확인 · 0.6초 뒤 창이 숨고 원래 앱으로 돌아가요</span>
+<div role="status" style="display: flex; align-items: flex-start; gap: 12px; padding: 16px; border: 1px solid #D3D8E0; border-radius: 10px; box-shadow: 0 2px 6px rgba(16, 24, 40, 0.10), 0 16px 36px rgba(16, 24, 40, 0.18); background: #FFFFFF">
+<span aria-hidden="true" style="flex: 0 0 auto; display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 999px; background: #18794E"><svg width="14" height="14" viewBox="0 0 14 14"><path d="m3.5 7.2 2.3 2.3 4.7-4.9" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<span style="font-size: 15px; line-height: 24px; font-weight: 600">저장했어요</span>
+<span style="overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 14px; line-height: 22px; color: #4B5262"><code style="padding: 1px 4px; border-radius: 4px; background: #F1F3F6; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px">Dockerfile</code> 고칠 때마다 <code style="padding: 1px 4px; border-radius: 4px; background: #F1F3F6; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12.5px">npm install</code> 다시 돎</span>
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":720,"height":560}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

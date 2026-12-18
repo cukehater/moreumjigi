@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>오류 · 모름지기</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+@font-face{font-family:'Pretendard';src:url(/_blob/d6a7335d1dba51b0f1fb102454f596df) format('woff2');font-weight:45 920;font-display:swap}
+body{margin:0}
+a{color:#2348C4}a:hover{color:#1B3A9F}
+</style>
+</helmet>
+<div style="min-height: 100vh; box-sizing: border-box; display: flex; justify-content: center; padding: 20vh 24px 48px; background: #FFFFFF; color: #16181D; font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif; word-break: keep-all">
+<main style="width: 100%; max-width: 560px; display: flex; flex-direction: column; gap: 12px">
+<p aria-hidden="true" style="margin: 0 0 28px; display: flex; align-items: flex-start; gap: 3px; font-size: 18px; line-height: 26px; font-weight: 700; letter-spacing: -0.02em">모름지기<span style="width: 5px; height: 5px; margin-top: 5px; border-radius: 1px; background: #2A55D4"></span></p>
+<h1 style="margin: 0; font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.01em">화면을 불러오지 못했어요</h1>
+<p style="margin: 0; font-size: 15px; line-height: 24px; color: #4B5262">잠시 후 새로고침해 주세요. 빠른 입력에 쓰던 내용은 이 기기에 남아 있어요.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px">
+<button type="button" style="height: 40px; padding: 0 18px; border: 0; border-radius: 6px; background: #2A55D4; color: #FFFFFF; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer">새로고침</button>
+<a href="Main.dc.html" style="display: inline-flex; align-items: center; height: 40px; padding: 0 16px; box-sizing: border-box; border: 1px solid #C9CED6; border-radius: 6px; background: #FFFFFF; color: #16181D; text-decoration: none; font-size: 14px; font-weight: 500">모름 로그로 가기</a>
+</div>
+<button type="button" aria-expanded="false" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 4px; height: 32px; margin-top: 20px; padding: 0 8px 0 2px; border: 0; border-radius: 6px; background: transparent; color: #3D4452; font-family: inherit; font-size: 14px; font-weight: 500; cursor: pointer"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color: #646B7A"><path d="m8 5 5 5-5 5"></path></svg>자세한 정보</button>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

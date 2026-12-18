@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>P02 단축키 도움말 · 모름지기</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Pretendard';src:url(/_blob/d6a7335d1dba51b0f1fb102454f596df) format('woff2');font-weight:45 920;font-display:swap}
+body{margin:0}
+a{color:#2348C4}a:hover{color:#1B3A9F}
+</style>
+</helmet>
+<div style="position: relative; height: 100vh; overflow: hidden; background: #FFFFFF; color: #16181D; font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif; word-break: keep-all">
+<div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none">
+<dc-import name="Main" hint-size="100%,900px"></dc-import>
+</div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(22, 24, 29, 0.36)"></div>
+<div role="dialog" aria-modal="true" aria-labelledby="p02-title" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(560px, calc(100% - 32px)); max-height: calc(100% - 48px); overflow: auto; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px; padding: 18px 20px 22px 24px; border-radius: 12px; background: #FFFFFF; box-shadow: 0 2px 6px rgba(16, 24, 40, 0.08), 0 16px 40px rgba(16, 24, 40, 0.20)">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<h2 id="p02-title" style="margin: 0; font-size: 17px; line-height: 26px; font-weight: 600">단축키</h2>
+<a href="Main.dc.html" aria-label="닫기" style="display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 6px; color: #4B5262"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="m5.5 5.5 9 9M14.5 5.5l-9 9"></path></svg></a>
+</div>
+<sc-for list="{{ groups }}" as="g" hint-placeholder-count="4">
+<section style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0 0 4px; font-size: 13px; line-height: 18px; font-weight: 600; color: #646B7A">{{ g.title }}</h3>
+<sc-for list="{{ g.rows }}" as="r" hint-placeholder-count="3">
+<div style="display: grid; grid-template-columns: 136px minmax(0, 1fr); column-gap: 12px; align-items: start; min-height: 30px">
+<span style="display: flex; flex-wrap: wrap; gap: 4px; padding-top: 3px"><sc-for list="{{ r.keys }}" as="k" hint-placeholder-count="1"><kbd style="display: inline-flex; align-items: center; justify-content: center; min-width: 24px; height: 24px; padding: 0 7px; box-sizing: border-box; border: 1px solid #D3D8E0; border-bottom-width: 2px; border-radius: 4px; background: #FFFFFF; color: #3D4452; font-family: inherit; font-size: 13px; font-weight: 500">{{ k.n }}</kbd></sc-for></span>
+<span style="display: flex; flex-direction: column; padding: 4px 0 2px; font-size: 14px; line-height: 22px">{{ r.text }}<sc-if value="{{ r.sub }}" hint-placeholder-val="{{ false }}"><span style="font-size: 12px; line-height: 18px; color: #646B7A">{{ r.sub }}</span></sc-if></span>
+</div>
+</sc-for>
+</section>
+</sc-for>
+<p style="margin: -8px 0 0; padding-left: 148px; font-size: 13px; line-height: 20px; color: #4B5262">앱을 열면 '상황' 칸에 커서가 있어요.</p>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var k = function () { return Array.prototype.slice.call(arguments).map(function (n) { return { n: n }; }); };
+    return {
+      groups: [
+        { title: '어디서나', rows: [
+          { keys: k('N'), text: '새 모름 로그', sub: '모름 로그 화면에서는 맨 위 칸으로 가요' },
+          { keys: k('/'), text: '검색 칸이 있는 화면에서 검색으로 이동', sub: '' },
+          { keys: k('?'), text: '단축키 도움말 열기·닫기', sub: '' },
+          { keys: k('Esc'), text: '빠른 입력·패널·대화상자 닫기', sub: '' }
+        ] },
+        { title: '빠른 입력', rows: [
+          { keys: k('Enter'), text: '저장 (상황 칸)', sub: '' },
+          { keys: k('Enter', ','), text: '키워드 추가 (키워드 칸)', sub: '칸이 비어 있으면 저장해요' },
+          { keys: k('Ctrl+Enter'), text: '어느 칸에서나 저장', sub: '' },
+          { keys: k('Tab'), text: '다음 칸', sub: '' }
+        ] },
+        { title: '목록·상세', rows: [
+          { keys: k('↑', '↓'), text: '목록에서 행 이동', sub: '' },
+          { keys: k('Enter'), text: '상세 열기', sub: '' },
+          { keys: k('Ctrl+Enter'), text: '상세·폼 저장', sub: '' }
+        ] },
+        { title: '앱 열기', rows: [
+          { keys: k('Win+1'), text: '작업 표시줄 1번 칸에 고정했을 때', sub: '' }
+        ] }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>S00 로그인 (모바일) · 모름지기</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+@font-face{font-family:'Pretendard';src:url(/_blob/d6a7335d1dba51b0f1fb102454f596df) format('woff2');font-weight:45 920;font-display:swap}
+body{margin:0}
+a{color:#2348C4}a:hover{color:#1B3A9F}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; overflow: hidden; padding: 111px 24px 34px; background: #FFFFFF; color: #16181D; font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif; word-break: keep-all">
+<main style="display: flex; flex-direction: column; gap: 32px">
+<h1 style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">로그인</h1>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p aria-hidden="true" style="margin: 0; display: flex; align-items: flex-start; gap: 4px; font-size: 28px; line-height: 36px; font-weight: 700; letter-spacing: -0.025em">모름지기<span style="width: 7px; height: 7px; margin-top: 7px; border-radius: 1.5px; background: #2A55D4"></span></p>
+<p style="margin: 0; font-size: 16px; line-height: 24px; color: #4B5262">막힌 순간을 1줄로 남기는 곳</p>
+</div>
+<form style="display: flex; flex-direction: column; gap: 16px; margin: 0">
+<input type="text" name="username" autocomplete="username" value="모름지기" tabindex="-1" aria-hidden="true" style="position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<label for="m00-pw" style="font-size: 13px; line-height: 18px; font-weight: 600; color: #3D4452">비밀번호</label>
+<div style="display: flex; align-items: center; height: 52px; box-sizing: border-box; padding: 0 4px 0 14px; border: 1px solid #8A919E; border-radius: 8px; background: #FFFFFF">
+<input id="m00-pw" type="password" autocomplete="current-password" style="flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; outline: 0; background: transparent; color: #16181D; font-family: inherit; font-size: 16px">
+<button type="button" aria-label="비밀번호 보기" style="display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 8px; background: transparent; color: #4B5262; cursor: pointer"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 10s2.75-5 7.5-5 7.5 5 7.5 5-2.75 5-7.5 5-7.5-5-7.5-5z"></path><circle cx="10" cy="10" r="2.25"></circle></svg></button>
+</div>
+</div>
+<button type="button" style="height: 52px; border: 0; border-radius: 8px; background: #2A55D4; color: #FFFFFF; font-family: inherit; font-size: 16px; font-weight: 600; cursor: pointer">로그인</button>
+</form>
+<div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px; line-height: 22px">
+<p style="margin: 0; color: #3D4452">30일 동안 로그인이 유지돼요.</p>
+<p style="margin: 0; color: #646B7A">비밀번호는 서버 환경 변수에 있어요. 잊었다면 서버 설정을 확인해 주세요.</p>
+</div>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
